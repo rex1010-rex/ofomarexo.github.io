@@ -34,7 +34,7 @@
   </section>
 
   <footer>
-    <p>&copy; 2025 Ofoma Rex</p>
+    <p>&copy; 2026 Ofoma Rex</p>
   </footer>
 </body>
 </html>
